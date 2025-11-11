@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    background-color: aqua;
+    text-align: center;
+    padding: 25px;
+}
+section{
+    background-color: pink;
+    text-align:center;
+}
+section img{
+    padding: 5px;
+}
+section h3{
+    text-align: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+section p{
+    text-align: center;
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.head a{
+    background-color: orchid;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.head a:hover{
+    background-color: aqua;
+}
+
+h2{
+    text-align: center;
+    font-size: 3rem;
+}
+
+main{
+    text-align: center;
+    background-color:beige;
+}
+main h2{
+    padding: 5px;
+}
+.product-grid{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card{
+    background:burlywood;
+    width: 260px;
+    padding: 15px;
+    margin: 15px;
+    border-radius:15px;
+    text-align: center;
+}
+
+.product-card img{
+    width: 200px;
+    height: 200px;
+    border-radius:10px;
+}
+.product-card h3{
+    margin:10px;
+    text-align: center;
+}
+
+#dp{
+    margin-bottom:10px;
+    text-decoration: line-through;
+    color: grey;
+}
+
+.product-card note{
+    text-align: center;
+}
+
+.product-card a{
+    display: inline-block;
+    background-color: orchid;
+    color: white;
+    padding:4px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.product-card a:hover{
+    background-color: aqua;
+}
+
+.truth{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+footer{
+    text-align: center;
+    background-color: aqua;
+    color: darkorchid;
+    padding: 15px;
+}
+@media screen and (max-width: 767px){
+    .product-grid{
+        display: flex;
+        flex-direction: column;
+    }
+}

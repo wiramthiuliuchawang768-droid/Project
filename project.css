@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background-image: url(music.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment:fixed;
+   background-size: cover;
+   text-align: center;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1{
+    color: white;
+    font-size: 4rem;
+}
+
+nav a{
+    color: dodgerblue;
+    margin: 10px;
+    text-decoration: none;
+}
+
+figure{
+    text-align: left;
+}
+
+h2{
+    text-align: center;
+    color: red;
+    font-size: 3rem;
+}
+
+.bubble{
+    text-align: left;
+    background-color: hsl(232, 100%, 84%);
+    padding: 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font:bold 16px Arial,sans-serif;
+}
+
+.old a{
+    background-color: rgb(218, 112, 158);
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;  
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.old a:hover{
+    background-color: antiquewhite;
+    color: black;
+}
+@media screen and (max-width : 767px){
+    header{
+        display: flex;
+        flex-direction: column;
+    }
+    figure img{
+        width: 200px;
+        height: 200px;
+    }
+    nav p{
+        color: white;
+    }
+}
